@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI";
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+
+.navbar {
+  background: #222;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navbar span {
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.navbar span:hover {
+  color: #00d4ff;
+}
+
+.active {
+  color: #00d4ff;
+  font-weight: bold;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+
+.card {
+  width: 220px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+.details {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+.subnav button {
+  margin: 10px;
+}
+
+.dashboardBox {
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+button {
+  padding: 8px 15px;
+  border: none;
+  background: #5c6ac4;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #3f47a3;
+}
